@@ -1,4 +1,4 @@
 interface:
-  display_name: "安静の GitHub Journey"
+  display_name: "安静の计算机北冥神功"
   short_description: "吸收整体设计思路，积累可复用的领域实践与技术常识，形成设计判断"
   default_prompt: "使用 $anjing-happy-github-journey 吸收这份素材的整体设计思路，按需要积累领域实践与技术常识，讲清什么情况下值得借鉴，保留来源和原件，逐条供我校准。"
