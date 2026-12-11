@@ -6,6 +6,8 @@
 - 公开仓库：[anjing-le/happy-github-journey](https://github.com/anjing-le/happy-github-journey)
 - 之前的结构预览保存在 Git 历史中。
 
+2026-12-11 收录 AgentLoop 进化数据飞轮文章：私有保存微信 HTML、正文与 9 张静态配图，逐图核对。新增反馈链路关联、版本化标注回流、经验审核发布 3 个领域实践和 Baggage 概念，复用版本化评测集与模型评审校准；内容均为待校准初稿。区分上下文传播与 Span 属性、模型评分与业务正确、经验发布与实际改善，未运行其内部系统或验证改进效果。
+
 ## 本地构建
 
 需要 Node.js 18 或更新版本。无第三方依赖。
